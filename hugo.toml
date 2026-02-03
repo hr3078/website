@@ -1,0 +1,16 @@
+baseURL = 'https://gaganraghavappa.com/'
+languageCode = 'en-us'
+title = 'Gagan Raghavappa - Consultant, Developer and Educator'
+
+[params]
+  name = "Gagan Raghavappa"
+  role = "Consultant @SAP"
+  description = "I make my living as a Consultant, but I’m a full-time tech nerd at heart. I build things that work, learn relentlessly, and unwind with golf and football"
+  
+  # Social Links - Replace with YOUR actual links
+  # github = "https://github.com/yourusername"
+  #twitter = "https://twitter.com/yourusername"
+  linkedin = "https://linkedin.com/in/yourusername"
+  #youtube = "https://youtube.com/@yourusername"
+  #bluesky = "https://bsky.app/profile/yourusername"
+  #twitch = "https://twitch.tv/yourusername"
